@@ -1,0 +1,42 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log
+package-lock.json 
+
+# AWS Lambda deployment artifacts
+deploy/lambda.zip
+deploy/
+
+# Environment variables and sensitive files
+.env
+*.pem
+*.key
+*.cert
+*.secret
+
+# Local testing and mock-related files
+mocks/*.log
+test/*.log
+
+# Local DynamoDB data (if using local DynamoDB)
+.dynamodb/
+*.db
+
+# Editor and OS-specific files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test coverage reports
+coverage/
+jest-coverage/
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+tmp/
+temp/
